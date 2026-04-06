@@ -1,4 +1,4 @@
-# # Hello, we are Senior Home 👴👵! 
+# Hello, we are Senior Home 👴👵! 
 
 Team Logo
 
