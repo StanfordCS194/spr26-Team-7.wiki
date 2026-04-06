@@ -1,6 +1,9 @@
-# Hello, we are Senior Home 👴👵! 
+<h1 align="center">Senior Home 👴👵</h1>
 
-Team Logo
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4756d38f-ca97-4a56-835a-112474a3c319" width="200"/>
+</p>
+
 
 Team Theme Music
 
