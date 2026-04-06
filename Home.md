@@ -10,7 +10,7 @@ Team Theme Music
 
 | Member | Skills | Personal Traits | Desired Growth | Weaknesses |
 |---|---|---|---|---|
-| <img src="https://github.com/user-attachments/assets/56489604-bbbe-4dda-a426-981274ae4aaf" width="40"/> **Lianne Cha** | AI/ML, NLP, full-stack mobile & web development (React Native) | Disciplined, flexible, loves learning | To gain deeper technical experience by building more complex, AI-driven end-to-end systems | Needs a big-picture plan before working |
+| <img src="https://github.com/user-attachments/assets/56489604-bbbe-4dda-a426-981274ae4aaf" width="60"/> **Lianne Cha** | AI/ML, NLP, full-stack mobile & web development (React Native) | Disciplined, flexible, loves learning | To gain deeper technical experience by building more complex, AI-driven end-to-end systems | Needs a big-picture plan before working |
 | **Lauren Yu** | User testing, aesthetics & design, statistical analysis | Detail-oriented, plans ahead, thorough note-taker | Completing MVP and rolling out a polished, scalable app | Can get overly focused on small details; relies on notes to stay organized |
 | **Elijah Song** | AI/ML, backend systems, NLP | Works in focused bursts with rest in between | Building a full-stack application end-to-end; improving frontend skills | Needs to prioritize tasks more effectively |
 | **Zion Asemota** | UI/UX design, full-stack development, unit testing, mobile app development (React Native & Swift) | Disciplined, strong prioritization skills | Building a well-rounded application that meets project goals | Can get overwhelmed under chaotic or high-stress conditions |
