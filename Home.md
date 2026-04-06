@@ -1,4 +1,4 @@
-<h1 align="center">Senior Home 👴👵</h1>
+<h1 align="center">Hi, we are team Senior Home 👴👵</h1>
 <p align="center">
   <img src="https://github.com/user-attachments/assets/4756d38f-ca97-4a56-835a-112474a3c319" width="200"/>
 </p>
