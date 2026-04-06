@@ -1,7 +1,8 @@
-<h1>
-  <img src="https://github.com/user-attachments/assets/4756d38f-ca97-4a56-835a-112474a3c319" width="40" style="vertical-align: middle;"/>
-  Senior Home 👴👵
-</h1>
+# Senior Home 👴👵
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4756d38f-ca97-4a56-835a-112474a3c319" width="300"/>
+</p>
 
 
 Team Theme Music
