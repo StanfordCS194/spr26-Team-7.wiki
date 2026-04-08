@@ -6,9 +6,7 @@
 Team Theme Song: https://youtu.be/oB9JIz72BoM?si=nBQypf0LfujHviHw
 
 # Synopsis
-You only use a map to get from A to B. But what if there was a map that let you enjoy the journey?
-
-Most map apps optimize for one thing: speed. But navigation doesn’t have to mean tunnel vision. Many of us spend so much time in transit, and that time could be made much more interesting. Wander is a map app for San Francisco that builds routes around you. It spices up your existing journey by recommending stops along the way: a coffee shop, a detour through a new neighborhood, or some fun facts about the mural you walk past every day. You can also ditch the destination entirely and build a custom walking map around all the places you’ve been meaning to explore. Whether you want to make a planned trip more exciting or spend a full afternoon wandering the city, Wander helps you rediscover San Francisco, one route at a time.
+Wander is an exploration-focused navigation app that turns everyday travel into a richer, safer experience. Instead of just optimizing for speed, it builds routes around you, blending safety insights, scenic paths, and personalized points of interest based on your vibe or intent. Whether you’re heading somewhere or just have time to wander, Wander helps you discover new places and rediscover familiar ones.
 
 # Our Team
 
