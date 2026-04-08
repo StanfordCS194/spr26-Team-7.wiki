@@ -6,7 +6,7 @@
 Team Theme Song: https://youtu.be/oB9JIz72BoM?si=nBQypf0LfujHviHw
 
 # Synopsis
-Wander is an exploration-focused navigation app that turns everyday travel into a richer, safer experience. Instead of just optimizing for speed, it builds routes around you, blending safety insights, scenic paths, and personalized points of interest based on your vibe or intent. Whether you’re a tourist or a long-time local, Wander helps you discover new places and rediscover familiar ones.
+Wander is an exploration-focused navigation app that turns everyday travel into a richer, safer experience. Instead of just optimizing for speed, it builds routes around you, blending safety insights, scenic paths, and personalized points of interest based on your vibe or intent. Whether you’re a tourist or a long-term local, Wander helps you discover new places and rediscover familiar ones.
 
 # Our Team
 
