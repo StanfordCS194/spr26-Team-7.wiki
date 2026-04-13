@@ -6,7 +6,8 @@
 Team Theme Song: https://youtu.be/oB9JIz72BoM?si=nBQypf0LfujHviHw
 
 # Synopsis
-Wander is an exploration-focused navigation app that turns everyday travel into a richer, safer experience. Instead of just optimizing for speed, it builds routes around you, blending safety insights, scenic paths, and personalized points of interest based on your vibe or intent. Whether you’re a tourist or a long-term local, Wander helps you discover new places and rediscover familiar ones.
+GovChat is a mobile app that lets users report civic issues (e.g. potholes, broken streetlights, or illegal dumping) by simply taking a photo. The app automatically identifies the problem, captures the location, and routes the report to the right government agency. No forms, no figuring out which department to contact. Every report also feeds into a public dashboard that tracks what's been reported, how often, and where. This gives residents, community organizers, and local officials a shared view of what’s happening and where, making it easier to spot patterns, prioritize resources, and push for accountability.
+
 
 # Our Team
 
