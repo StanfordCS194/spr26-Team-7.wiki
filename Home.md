@@ -10,6 +10,8 @@ GovChat is a mobile app that lets users report civic issues (e.g. potholes, brok
 
 Every report also feeds into a public dashboard that tracks what's been reported, how often, and where. This gives residents, community organizers, and local officials a shared view of what’s happening and where, making it easier to spot patterns, prioritize resources, and push for accountability.
 
+# PRD 
+https://docs.google.com/document/d/12odjIfB2htaujJZMObRc7f98BfSuHXb10A2OAF-VUy4/edit?usp=sharing
 
 # Our Team
 
