@@ -28,6 +28,28 @@ Reactions to our proposed system. By walking users through the concept, we obser
 
 Speaking with members of our non-target users also helped us eliminate suburban regions from our area of focus. Suburban residents reported fewer civic issues and found local governments much more responsive and accountable when resolving reported issues. As such, urban residents both have a higher volume of issues and a higher incentive to report problems.  
 
+# Prototype
+Here is the [link](https://floor-cork-73394307.figma.site) to our prototype.
+
+# Data Collection
+| Name | Interviewer | Key Insight | Ease (1–7) | Use Likelihood (1–7) | 311 Likelihood (1–7) | Clicks |
+|------|------------|------------|------------|---------------------|---------------------|--------|
+| Patrick | Lauren | Frustrated by too many steps, logins, and time required in current systems | 5 | 3 | 2 | 4 |
+| Won | Lauren | Found UI very easy; wants case reopening, sharing, and safeguards against abuse | 7 | 7 | 4 | 4 |
+| Ally | Lauren | Doesn’t feel empowered to report issues despite noticing them often | 7 | 6 | 1 | 6 |
+| Alex | Lianne | Values speed and simplicity; needs trust in follow-up to increase usage | 6 | 6 | 4 | 4 |
+| Subin | Lianne | Avoids reporting due to confusion and language barriers; prefers guided tools | 5 | 6 | 3 | 5 |
+| Daniel | Lianne | Strong fit; values fast, mobile workflow but wants better tracking updates | 7 | 7 | 6 | 3 |
+| Ini | Zion | UI approachable but confusing; unclear flow reduces likelihood of use | — | — | — | — |
+| Marckwin | Zion | Navigation confusing; suggests onboarding/intro to explain system | — | — | — | — |
+| Shalom | Zion | Sees potential but lacks motivation; wants summary/dashboard view | — | — | — | — |
+| Jonathan | Elijah | Faster than 311 but still low motivation; suggests gamification | 6 | 5 | 3 | 4 |
+| Kaden | Elijah | Aware of issues but hesitant to report; ease doesn’t guarantee usage | 5 | 3 | 3 | 4 |
+| Anker | Elijah | Rarely encounters issues; no strong need for product | 5 | 1 | 1 | 5 |
+| Connor | Gwen | Needs proof of government follow-through to feel motivated | 5 | 3* | 1 | 4 |
+| Cassandra | Gwen | Wants feedback + accountability; frustrated by lack of resolution | 6 | 5 | 4 | 5 |
+| Wendy | Gwen | Finds improvement over 311 marginal; wants transparency in response times | 4 | 3 | 5 | 4 |
+
 # PRD 
 https://docs.google.com/document/d/12odjIfB2htaujJZMObRc7f98BfSuHXb10A2OAF-VUy4/edit?usp=sharing
 
