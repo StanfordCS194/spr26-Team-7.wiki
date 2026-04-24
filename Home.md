@@ -6,9 +6,9 @@
 Team Theme Song: https://youtu.be/oB9JIz72BoM?si=nBQypf0LfujHviHw
 
 # Synopsis
-GovChat is a mobile app that lets users report civic issues (e.g. potholes, broken streetlights, or illegal dumping) by simply taking a photo. The app automatically identifies the problem, captures the location, and routes the report to the right government agency. No forms, no figuring out which department to contact. 
+GovChat is a mobile app that lets users report civic issues (e.g. potholes, broken streetlights, or illegal dumping) by simply taking a photo. The app automatically identifies the problem, captures the location, and routes the report to the right government agency. No forms, no figuring out which department to contact. The app operates independently of government API keys, so it works in cities like San Jose that don't offer a public API and can't be shut down at a city's discretion.
 
-Every report also feeds into a public dashboard that tracks what's been reported, how often, and where. This gives residents, community organizers, and local officials a shared view of what’s happening and where, making it easier to spot patterns, prioritize resources, and push for accountability.
+Every report moves through visible status stages so users know what's happening with their submission, with estimated resolution times based on years of historical city data. Reports also feed into a public dashboard that tracks what's been reported, how often, and where. This gives residents, community organizers, and local officials a shared view of what's happening, making it easier to spot patterns, prioritize resources, and push for accountability.
 
 
 # PRD 
