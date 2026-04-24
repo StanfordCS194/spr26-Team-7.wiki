@@ -37,10 +37,10 @@ Reactions to our proposed system. By walking users through the concept, we obser
 
 Speaking with members of our non-target users also helped us eliminate suburban regions from our area of focus. Suburban residents reported fewer civic issues and found local governments much more responsive and accountable when resolving reported issues. As such, urban residents both have a higher volume of issues and a higher incentive to report problems.  
 
-# Prototype
+## Prototype
 Here is the [link](https://floor-cork-73394307.figma.site) to our prototype.
 
-# Data Collection
+## Data Collection
 | Name | Interviewer | Key Insight | Ease (1–7) | Use Likelihood (1–7) | 311 Likelihood (1–7) | Clicks |
 |------|------------|------------|------------|---------------------|---------------------|--------|
 | Patrick | Lauren | Frustrated by too many steps, logins, and time required in current systems | 5 | 3 | 2 | 4 |
