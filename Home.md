@@ -12,12 +12,11 @@ Every report also feeds into a public dashboard that tracks what's been reported
 
 
 # PRD 
-Here is the [link](url https://docs.google.com/document/d/1El19oZogaHUueeYN6MJJU3Dzdf_Vc8eDOU2qBWLouHU/edit?usp=sharing) to our PRD.
+Here is the [link](https://docs.google.com/document/d/1El19oZogaHUueeYN6MJJU3Dzdf_Vc8eDOU2qBWLouHU/edit?usp=sharing) to our PRD.
 
 
 # Customer Discovery 
-Here is the [link](url https://docs.google.com/document/d/1C1mx_Q57fIRwdp0A1P8TO52pOV8s8_JgAoyoi4t9294/edit?usp=sharing
-) to our Customer Discovery Summary and interview specifics.
+Here is the [link](https://docs.google.com/document/d/1C1mx_Q57fIRwdp0A1P8TO52pOV8s8_JgAoyoi4t9294/edit?usp=sharing) to our Customer Discovery Summary and interview specifics.
 
 ## Target Audience
 Our target audience includes residents aged 23-45 of urban cities in the bay, specifically targeting San Jose. This age range includes working professionals, homeowners, and commuters who regularly interact with city infrastructures and are most likely to notice issues like potholes, illegal dumping, abandoned vehicles, and more. Additionally, they are in an age range that often relies on smartphones and may appreciate a mobile tool.  
