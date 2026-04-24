@@ -10,7 +10,16 @@ GovChat is a mobile app that lets users report civic issues (e.g. potholes, brok
 
 Every report also feeds into a public dashboard that tracks what's been reported, how often, and where. This gives residents, community organizers, and local officials a shared view of what’s happening and where, making it easier to spot patterns, prioritize resources, and push for accountability.
 
-# Target Audience
+
+# PRD 
+https://docs.google.com/document/d/1El19oZogaHUueeYN6MJJU3Dzdf_Vc8eDOU2qBWLouHU/edit?usp=sharing
+
+
+# Customer Discovery 
+https://docs.google.com/document/d/1C1mx_Q57fIRwdp0A1P8TO52pOV8s8_JgAoyoi4t9294/edit?usp=sharing
+
+
+## Target Audience
 Our target audience includes residents aged 23-45 of urban cities in the bay, specifically targeting San Jose. This age range includes working professionals, homeowners, and commuters who regularly interact with city infrastructures and are most likely to notice issues like potholes, illegal dumping, abandoned vehicles, and more. Additionally, they are in an age range that often relies on smartphones and may appreciate a mobile tool.  
 
 San Jose is the largest city in Northern California with nearly 1 million residents ([Data Commons](https://datacommons.org/ranking/Count_Person/City/geoId/06)) and its top city priorities indicate a desire for improved civic features, including safer communities and cleaning neighborhoods ([San Jose Website](https://www.sanjoseca.gov/your-government/departments-offices/office-of-the-city-manager/city-council-focus-areas)). San Jose also has existing reporting abilities (including the 311 app), but current solutions experience unintuitive UI, confusing issue categories, and long forms.  
@@ -49,10 +58,6 @@ Here is the [link](https://floor-cork-73394307.figma.site) to our prototype.
 | Connor | Gwen | Needs proof of government follow-through to feel motivated | 5 | 3* | 1 | 4 |
 | Cassandra | Gwen | Wants feedback + accountability; frustrated by lack of resolution | 6 | 5 | 4 | 5 |
 | Wendy | Gwen | Finds improvement over 311 marginal; wants transparency in response times | 4 | 3 | 5 | 4 |
-
-# PRD 
-https://docs.google.com/document/d/12odjIfB2htaujJZMObRc7f98BfSuHXb10A2OAF-VUy4/edit?usp=sharing
-
 
 
 # Our Team
