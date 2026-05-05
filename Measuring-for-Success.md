@@ -14,12 +14,12 @@
 
 | Type | Objective / Key Result | Score | Notes |
 |---|---|---|---|
-| O | Make it easier for citizens to report civic issues in their city. | 0.5 |  |
-| KR1 | Research the current modes of civic reporting and understand why or if users aren’t reporting issues. | 0.7 |  |
-| KR2 | Conduct initial user tests to validate our assumptions about the user experience and test basic features of our product. | 0.7 |  |
-| KR3 | Build a reporting flow that allows users to submit a photo, location, issue category, and description. | 0.5 |  |
-| KR4 | Enable users in two or more cities to report civic issues. | 0.3 |  |
-| KR5 | Explore potential partnerships with local governments. | 0 |  |
+| O | Make it easier for citizens to report civic issues in their city. | 0.5 | Our current prototype focuses on the reporting process with a photo-based flow. |
+| KR1 | Research the current modes of civic reporting and understand why or if users aren’t reporting issues. | 0.7 | We have looked into how citizens can report directly to the government as well as direct competitors we might have. |
+| KR2 | Conduct initial user tests to validate our assumptions about the user experience and test basic features of our product. | 0.7 | We have tested our product with 15 users and have gotten feedback from our first Demo Day. |
+| KR3 | Build a reporting flow that allows users to submit a photo, location, issue category, and description. | 0.5 | Currently built out the basic flow. Working on building backend and expanding features. |
+| KR4 | Enable users in two or more cities to report civic issues. | 0.3 | Starting with one city (San Jose). |
+| KR5 | Explore potential partnerships with local governments. | 0 | TBD |
 
 ## Key Performance Indicators (KPIs)
 
