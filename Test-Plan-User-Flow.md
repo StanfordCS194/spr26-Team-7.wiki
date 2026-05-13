@@ -9,7 +9,7 @@
 ## Setup
 
 - **App access:** Testers open Expo Go on the test iPhones to load the latest development build.
-- **Test images:** A folder of 5 sample photos (pothole, graffiti, broken light, illegal dumping, damaged sidewalk) is saved in the photo library for the test version, the tester can choose which one to “report”
+- **Test images:** A folder of 6 sample photos (pothole, graffiti, broken light, illegal dumping, damaged sidewalk, damaged road) is saved in the photo library for the test version, the tester can choose which one to “report”
 - The backend is loaded with San Jose 311 historical data (2017–2025), so the dashboard is populated with past reports, resolution stats, and trends. There are also ~12 sample reports already in the system across categories, so testers can experience status tracking, the follow feature, and a populated dashboard from the start.
 
 ---
