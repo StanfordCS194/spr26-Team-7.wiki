@@ -7,7 +7,8 @@
 - [Customer Discovery](Home#customer-discovery)
 - [Data Collection](Home#data-collection)
 - [Prototype](Home#prototype)
-- [Test Plan/User Flow]
+- [Test Plan/User Flow](Test-Plan-User-Flow)
+
 ### Project Deliverables
 - [Measuring for Success](Measuring-for-Success)
 
