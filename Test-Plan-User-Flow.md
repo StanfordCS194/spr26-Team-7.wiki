@@ -61,15 +61,17 @@ For Path B and C: Does anything on the dashboard make the tester want to report 
 
 ## Feedback Mechanism
 
-A teammate observes and takes notes.
+Feedback was gathered through:
+###1. Google Form Surveys (Before and After Testing)
+[Linked here](https://docs.google.com/forms/d/15d_S9mTnVdEYbkoDuACHoqpwPUd9VjH0zzCPD_GLuzE/edit#responses)
+This form consists of a section to be filled out before testing, to establish takeaways about the existing 311 system, and a section following testing, to gauge how effectively our system improves upon the old. 
 
-### Capturing Feedback through Google Form
+###2. Verbal Feedback During Testing
+We want to get users' immediate takeaways and thought processes as they tried the product for the first time. This helps us get their gut instincts on flow/next steps, as well as more unfiltered reactions to components like the UI and dashboard.
 
-1. Linked Here
+###3. Observational Notes and Quantitative Measurement
+As each tester interacts with the app, a member of our team will watch them to note areas where they return to prior screens (demonstrating unclear flows) and count how many taps they need to complete our reporting flow.
 
-**Pros:** Standardized data capture; direct input to your project management system; ability to see patterns if a particular issue ends up with many comments
-
-**Cons:** Requires some Github setup time; slightly higher cognitive load than simple note taking.
 
 ---
 
@@ -114,7 +116,7 @@ We expected users to:
 
 ---
 
-# Testing Results
+## Testing Results
 
 Overall, testing strongly validated our assumptions around usability and engagement.
 
@@ -125,13 +127,26 @@ Across our tests:
 * Users heavily engaged with the dashboard, especially maps and district statistics
 * Users appreciated transparency features like timelines, issue tracking, and resolution statistics
 
-However, testing also revealed several areas where users wanted additional clarity, accountability, and transparency.
+However, testing also revealed several areas of confusion and friction.
+
+* Several users experienced confusion around dashboard interactions and toggles. One tester noted they were “a bit confused about what happens when clicking on the map,” while another “didn’t realize ‘by issue type’ is changeable through the toggle.”
+
+* Users wanted greater transparency into how civic issues are handled after submission. One tester questioned “how the app prioritizes certain issues,” while another noted they were “still a bit unclear how the issues are actually being solved.”
+
+* Multiple users expected richer interactions and navigation features, such as clickable report histories, district comparisons, and additional filtering tools. Users also requested “more filter options,” “ability to compare two districts,” and easier access to their own submitted reports.
 
 ---
 
-# Key Findings
+## Key Findings
 
-## Reporting Flow Was Fast and Intuitive
+### 1. Reporting Flow Was Fast and Intuitive
+
+Form results:
+
+<img width="649" height="256" alt="image" src="https://github.com/user-attachments/assets/27b56896-26ea-4757-8b9a-88343d9270ea" />
+
+<img width="546" height="235" alt="Screenshot 2026-05-15 at 11 35 32 AM" src="https://github.com/user-attachments/assets/efb4cb95-3f4d-4bfc-aa6d-d73756191b35" />
+
 
 Users were generally able to complete the reporting flow quickly:
 
@@ -152,7 +167,11 @@ This strongly validated our first product assumption:
 
 ---
 
-## Dashboard Features Drove High Engagement
+### 2. Dashboard Boosted Optimism and Engagement
+
+<img width="580" height="250" alt="Screenshot 2026-05-15 at 11 36 15 AM" src="https://github.com/user-attachments/assets/864ba2b0-9e2a-4f39-8a5c-f901cd35e733" />
+
+<img width="546" height="235" alt="Screenshot 2026-05-15 at 11 35 32 AM" src="https://github.com/user-attachments/assets/efb4cb95-3f4d-4bfc-aa6d-d73756191b35" />
 
 Users spent significant time:
 
@@ -176,7 +195,7 @@ This validated our second assumption:
 
 ---
 
-# Pre-Test vs. Post-Test Interpretation
+## Pre-Test vs. Post-Test Interpretation
 
 An important distinction in our testing process was that:
 
@@ -200,9 +219,9 @@ This allowed us to compare users’ initial assumptions about civic reporting wi
 
 ---
 
-# Surprises and Insights
+## Insights
 
-## Existing Civic Reporting Systems Were Viewed Negatively
+### 1. Existing Civic Reporting Systems Were Viewed Negatively
 
 Before testing, many users described existing civic reporting systems as:
 
@@ -219,7 +238,7 @@ This reinforced our belief that:
 
 ---
 
-## Ease of Reporting Improved More Than Trust in Government
+### 2. Ease of Reporting Improved More Than Trust in Government
 
 One of the most important findings was that users clearly distinguished between:
 
@@ -242,7 +261,7 @@ This suggests that:
 
 ---
 
-# What We Did Well
+## What We Did Well
 
 * Built an intuitive and low-friction reporting flow
 * Successfully reduced effort through AI-assisted issue classification
@@ -252,7 +271,7 @@ This suggests that:
 
 ---
 
-# What We Would Do Differently Next Time
+## What We Would Do Differently Next Time
 
 In future testing iterations, we would:
 
@@ -270,11 +289,11 @@ We would also like to test:
 
 ---
 
-# Actions We Plan to Take
+## Needed Changes
 
 Based on our midpoint review, we plan to prioritize:
 
-## UX Improvements
+### UX Improvements
 
 * smoother map interactions
 * improved filter discoverability
@@ -282,14 +301,14 @@ Based on our midpoint review, we plan to prioritize:
 * clearer onboarding and instructions
 * easier navigation between reports and dashboards
 
-## Transparency Features
+### Transparency Features
 
 * showing duplicate report frequency
 * explaining prioritization systems
 * surfacing backend workflow information
 * improving visibility into issue resolution timelines
 
-## Dashboard Enhancements
+### Dashboard Enhancements
 
 * richer charts and visualizations
 * district comparisons
@@ -298,7 +317,7 @@ Based on our midpoint review, we plan to prioritize:
 
 ---
 
-# Conclusions
+## Conclusions
 
 The midpoint review strongly validated the usability and engagement potential of CityFix.
 
@@ -315,3 +334,88 @@ These findings will directly shape the next iteration of CityFix as we continue 
 
 1. a simplified reporting tool, and
 2. a neighborhood transparency and civic engagement platform.
+
+
+---
+
+# EXTRA: Full feedback
+
+| User Beliefs Before Testing | Ratings / Evidence Before Testing | User Beliefs After Testing | Ratings / Evidence After Testing |
+|---|---|---|---|
+| Civic reporting systems are confusing and difficult to use. | Multiple users described existing systems as “outdated,” “high-friction,” or difficult to navigate in pre-test responses. | Reporting civic issues can actually be fast and intuitive. | Users rated the experience highly intuitive (6–7/7). Most users completed reporting in only 4–5 clicks. |
+| Reporting an issue probably takes too much effort to be worth it. | Several users reported never submitting a civic issue before because they did not know where to report or assumed it would be inconvenient. | The reporting flow felt simple and low-effort. | Comments included “Very intuitive workflow,” “simple process,” and “fast and easy to use.” |
+| Existing systems like 311 feel cumbersome or outdated. | Common pre-test sentiments included confusion around existing city reporting tools. | CityFix felt modern and streamlined. | Users positively highlighted AI-generated summaries, issue classification, and dashboard integration. |
+| Local governments may not be responsive to civic issues. | Initial confidence in government responsiveness was generally low: most testers rated confidence at **3/7** before testing. | Some users became more optimistic after seeing transparency features. | Confidence ratings changed from: Tester 1: **3 → 6**, Tester 2: **3 → 3**, Tester 3: **3 → 5**. |
+| Civic reporting feels disconnected from visible outcomes. | Users initially lacked visibility into what happens after reports are submitted. | Users appreciated issue tracking and transparency. | Positive reactions to timelines, resolution statistics, and district-level trends. |
+| Civic issue data is difficult to access or understand. | Users were generally unfamiliar with district-level civic data before testing. | Visualizations made issue data feel understandable and engaging. | Multiple users highlighted the map as the most compelling feature and spent significant time exploring district statistics. |
+| Users may not revisit a civic reporting platform after submitting an issue. | Before testing, users viewed civic reporting primarily as a one-time task. | Some users expressed interest in returning to the dashboard even without reporting an issue. | Users explored trends, maps, issue categories, and district comparisons beyond prompted tasks. |
+| AI-assisted reporting might feel inaccurate or uncontrollable. | We anticipated possible skepticism toward automated issue classification. | Users generally trusted the AI assistance because edits and overrides were possible. | Multiple users specifically praised the AI summary + optional override functionality. |
+| Minimal onboarding would likely be sufficient. | We intentionally avoided a pre-baked workflow to test intuitiveness. | The app was largely self-explanatory, but users still wanted more contextual explanations. | Users requested more information about districts, prioritization systems, and backend workflows. |
+| Users would mainly focus on completing their assigned task. | Testing paths focused users on either reporting or dashboard exploration. | Users often explored additional features beyond their assigned flow. | Many users independently interacted with maps, trends, district filters, and issue histories. |
+
+# Quantitative Testing Results
+
+## Government Confidence Ratings (Before vs After Testing)
+
+| Tester | Confidence Before Testing | Confidence After Testing | Change |
+|---|---|---|---|
+| Tester 1 | 3 | 6 | +3 |
+| Tester 2 | 3 | 3 | 0 |
+| Tester 3 | 3 | 5 | +2 |
+
+---
+
+## Reporting Flow Efficiency
+
+| Tester | Number of Clicks to Complete Reporting Flow |
+|---|---|
+| Tester 1 | 4 |
+| Tester 2 | 5 |
+| Tester 3 | 4 |
+
+### Average Click Count
+
+| Metric | Value |
+|---|---|
+| Average Number of Clicks | 4.33 |
+| Minimum Click Count | 4 |
+| Maximum Click Count | 5 |
+
+---
+
+## Usability / Intuitiveness Ratings
+
+| Tester | Ease / Intuitiveness Rating |
+|---|---|
+| Tester 1 | 6 / 7 |
+| Tester 2 | 7 / 7 |
+| Tester 3 | 6 / 7 |
+
+### Average Intuitiveness Rating
+
+| Metric | Value |
+|---|---|
+| Average Rating | 6.33 / 7 |
+
+---
+
+## Intervention / Confusion Metrics
+
+| Metric | Result |
+|---|---|
+| Users Requiring Intervention | 0 |
+| Users Unable to Complete Flow | 0 |
+| Users Reporting Confusion with Dashboard Toggles / Maps | 2 |
+| Users Requesting Additional Transparency / Context | 3 |
+
+---
+
+## Feature Engagement Mentions
+
+| Feature Mentioned Positively | Number of Testers |
+|---|---|
+| Map / District Visualization | 3 |
+| AI Summary / Classification | 2 |
+| Resolution Timelines | 2 |
+| District Statistics | 2 |
+| Dashboard Exploration Overall | 3 |
