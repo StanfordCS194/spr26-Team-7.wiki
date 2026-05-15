@@ -62,14 +62,15 @@ For Path B and C: Does anything on the dashboard make the tester want to report 
 ## Feedback Mechanism
 
 Feedback was gathered through:
-###1. Google Form Surveys (Before and After Testing)
+
+1. Google Form Surveys (Before and After Testing)
 [Linked here](https://docs.google.com/forms/d/15d_S9mTnVdEYbkoDuACHoqpwPUd9VjH0zzCPD_GLuzE/edit#responses)
 This form consists of a section to be filled out before testing, to establish takeaways about the existing 311 system, and a section following testing, to gauge how effectively our system improves upon the old. 
 
-###2. Verbal Feedback During Testing
+2. Verbal Feedback During Testing
 We want to get users' immediate takeaways and thought processes as they tried the product for the first time. This helps us get their gut instincts on flow/next steps, as well as more unfiltered reactions to components like the UI and dashboard.
 
-###3. Observational Notes and Quantitative Measurement
+3. Observational Notes and Quantitative Measurement
 As each tester interacts with the app, a member of our team will watch them to note areas where they return to prior screens (demonstrating unclear flows) and count how many taps they need to complete our reporting flow.
 
 
