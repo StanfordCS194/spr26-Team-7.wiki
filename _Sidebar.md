@@ -11,6 +11,7 @@
 
 ### Project Deliverables
 - [Measuring for Success](Measuring-for-Success)
+- [Promo Video](Promo-Video)
 
 ### Team Pages
 - [Elijah's Wiki Page](Elijah's-Wiki-Page)
