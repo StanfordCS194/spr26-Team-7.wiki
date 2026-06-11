@@ -4,6 +4,7 @@
 - [Home](Home)
 - [Synopsis](Home#synopsis)
 - [PRD](Home#PRD)
+- [Group Notes] (Home#group-notes)
 - [App Architecture] (Home#app-architecture)
 - [Customer Discovery](Home#customer-discovery)
 - [Data Collection](Home#data-collection)
