@@ -15,7 +15,10 @@ Every report moves through visible status stages so users know what's happening 
 Here is the [link](https://docs.google.com/document/d/12odjIfB2htaujJZMObRc7f98BfSuHXb10A2OAF-VUy4/edit) to our PRD.
 
 # Group Notes
-Here is the [link](https://docs.google.com/document/d/1kdrt_feEBBkGkU8C-Z-rk3eWLMQOULxt6Cc89Z3gdps/edit) to our group notes, which document our thought process in detail and how we thought of our app and our idea.
+Here is the [link](https://docs.google.com/document/d/1kdrt_feEBBkGkU8C-Z-rk3eWLMQOULxt6Cc89Z3gdps/edit) to our group notes, which document our ideation process, design decisions, and task management throughout the project. 
+
+# App Architecture 
+Here is the [link](https://docs.google.com/document/d/1hmlkcg4-j1QtnTe-JQteNt3Q4pycWeYfffrHzfJhVrk/edit?usp=sharing) to our app architecture, covering the full system design including data sources, backend infrastructure, ML pipeline, status tracking, and frontend flow.
 
 # Customer Discovery 
 Here is the [link](https://docs.google.com/document/d/1C1mx_Q57fIRwdp0A1P8TO52pOV8s8_JgAoyoi4t9294/edit?usp=sharing) to our Customer Discovery Summary and interview specifics.
