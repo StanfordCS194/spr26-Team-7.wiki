@@ -3,7 +3,7 @@
 ### Main Pages
 - [Home](Home)
 - [Synopsis](Home#synopsis)
-- [PRD](PRD)
+- [PRD](Home#PRD)
 - [App Architecture] (Home#app-architecture)
 - [Customer Discovery](Home#customer-discovery)
 - [Data Collection](Home#data-collection)
