@@ -12,7 +12,7 @@ Every report moves through visible status stages so users know what's happening 
 
 
 # PRD 
-Here is the [link](https://docs.google.com/document/d/1El19oZogaHUueeYN6MJJU3Dzdf_Vc8eDOU2qBWLouHU/edit?usp=sharing) to our PRD.
+Here is the [link](https://docs.google.com/document/d/12odjIfB2htaujJZMObRc7f98BfSuHXb10A2OAF-VUy4/edit) to our PRD.
 
 
 # Customer Discovery 
